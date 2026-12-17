@@ -1,0 +1,6 @@
+{
+  "name": "AI Smart Study",
+  "description": "Mobile-first AI study companion with instant doubt solving, multimodal note analysis, smart study planner, and adaptive MCQ practice tests.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

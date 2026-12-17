@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#0F172A" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0B0F19" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="aura" cx="50%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#2563EB" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B0F19" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tableGrad" x1="168" y1="126" x2="344" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0FCFF"/>
+      <stop offset="45%" stop-color="#67E8F9"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="crownLeft" x1="92" y1="212" x2="220" y2="126" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="crownRight" x1="420" y1="212" x2="290" y2="126" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="crownCenter" x1="256" y1="126" x2="256" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A5F3FC"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="girdleBand" x1="88" y1="212" x2="424" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="50%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="pavilionLeft" x1="92" y1="224" x2="256" y2="412" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="60%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="pavilionCore" x1="256" y1="224" x2="256" y2="412" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="48%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="pavilionRight" x1="420" y1="224" x2="256" y2="412" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="60%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <radialGradient id="floorGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#2563EB" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0B0F19" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="#0B0F19"/>
+  <rect width="512" height="512" rx="112" fill="url(#bgGlow)"/>
+  <circle cx="256" cy="246" r="210" fill="url(#aura)"/>
+  <ellipse cx="256" cy="434" rx="124" ry="20" fill="url(#floorGlow)"/>
+
+  <!-- 3D Brilliant-Cut Crown Table (Flat Octagonal Top) -->
+  <polygon points="184,126 328,126 364,158 148,158" fill="url(#tableGrad)"/>
+  <!-- Star & Bezel Facets -->
+  <polygon points="184,126 148,158 92,212 134,154" fill="#38BDF8" opacity="0.92"/>
+  <polygon points="148,158 214,198 158,214 92,212" fill="url(#crownLeft)"/>
+  <polygon points="148,158 256,158 214,198" fill="#67E8F9" opacity="0.95"/>
+  <polygon points="256,158 364,158 298,198" fill="#38BDF8" opacity="0.95"/>
+  <polygon points="256,158 298,198 256,216 214,198" fill="url(#crownCenter)"/>
+  <polygon points="364,158 420,212 354,214 298,198" fill="url(#crownRight)"/>
+  <polygon points="328,126 378,154 420,212 364,158" fill="#6366F1" opacity="0.9"/>
+
+  <!-- Upper/Lower Faceted Girdle Ring -->
+  <polygon points="92,212 158,214 256,216 354,214 420,212 420,226 354,228 256,230 158,228 92,226" fill="url(#girdleBand)"/>
+
+  <!-- Conical Pavilion Facets -->
+  <polygon points="92,226 158,228 256,412" fill="url(#pavilionLeft)"/>
+  <polygon points="158,228 214,229 256,412" fill="#06B6D4" opacity="0.72"/>
+  <polygon points="214,229 256,230 298,229 256,412" fill="url(#pavilionCore)"/>
+  <polygon points="298,229 354,228 256,412" fill="#4F46E5" opacity="0.88"/>
+  <polygon points="354,228 420,226 256,412" fill="url(#pavilionRight)"/>
+
+  <!-- Crisp Specular Facet Edges -->
+  <path d="M184 126H328L378 154L420 212V226L256 412L92 226V212L134 154L184 126ZM148 158H364M148 158L214 198L256 216L298 198L364 158M92 212L158 214L256 216L354 214L420 212M92 226L158 228L256 230L354 228L420 226M158 228L256 412M214 229L256 412M298 229L256 412M354 228L256 412M184 126L148 158L92 212M328 126L364 158L420 212" stroke="#E0F2FE" stroke-opacity="0.58" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Brilliant Crown Specular Sparkle -->
+  <polygon points="204,134 252,134 228,152 192,152" fill="#FFFFFF" opacity="0.45"/>
+  <circle cx="152" cy="158" r="4" fill="#FFFFFF" opacity="0.9"/>
+</svg>
